@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1059,
+  "structure": "umbrella",
+  "slug": "adelaidefinancebroker-152",
+  "project": "finance-brokers-adelaide-quotes-explained-9fb387d834a96cd35fc71",
+  "parent_t1_ref": "adelaidefinancebroker-010",
+  "node_role": "buffer",
+  "money_target": "adelaidefinancebroker.com.au",
+  "primary_kw": "finance brokers adelaide quotes explained",
+  "intended_url": "https://sitesau.github.io/adelaidefinancebroker-152/",
+  "tier": "T2",
+  "writeback_nonce": "a5647996497ce8b2",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/finance-brokers-adelaide-010/",
+      "anchor": "Finance Brokers Adelaide: A Practical Borrower Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
